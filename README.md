@@ -1,8 +1,8 @@
-# Development and External Validation of Explainable Machine Learning Models for Cardiovascular Disease Prediction
+# Explainable Machine Learning for Heart Failure Mortality Prediction: Comparative Modeling, Leakage-Aware Validation, and Independent Cardiovascular Benchmarking 
 
 ## Overview
 
-This repository provides reproducible code and data resources for a cardiovascular disease prediction study using machine learning, explainable artificial intelligence, and external validation. The analysis evaluates multiple supervised learning algorithms for heart failure prediction and examines whether optimized models retain acceptable performance when applied to an independent cardiovascular dataset.
+This repository provides reproducible code and data resources for a cardiovascular disease prediction study using machine learning, explainable artificial intelligence, and independent benchmarking. The analysis evaluates multiple supervised learning algorithms for heart failure prediction and examines whether optimized models retain acceptable performance when applied to an independent cardiovascular dataset.
 
 ## Repository
 
