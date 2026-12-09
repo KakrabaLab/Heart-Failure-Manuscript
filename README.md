@@ -1,4 +1,4 @@
-# Explainable Machine Learning for Heart Failure Mortality Prediction: Comparative Modeling, Leakage-Aware Validation, and Independent Cardiovascular Benchmarking 
+# Reproducible Pipeline for Explainable Machine Learning for Heart Failure Mortality Prediction: Comparative Modeling, Leakage-Aware Validation, and Independent Cardiovascular Benchmarking 
 
 ## Overview
 
