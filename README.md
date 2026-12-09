@@ -13,6 +13,7 @@ This repository provides reproducible code and data resources for a cardiovascul
  Samuel Assefa, and Samuel Kakraba 
 
 - **Academic identifier:** ORCID: https://orcid.org/0000-0001-8124-4493
+- Accepted : Medcomm (Wiley)
 
 ## Repository Contents
 
